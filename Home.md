@@ -8,4 +8,6 @@ g
 ***
 [sdf](df)
 
-[how to install][home]
+[how to install](home)
+
+[[second pages|how to install]]

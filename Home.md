@@ -8,4 +8,4 @@ g
 ***
 [sdf](df)
 
-[how to install]
+[how to install][home]
